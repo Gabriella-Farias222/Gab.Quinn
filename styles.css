@@ -1,0 +1,525 @@
+
+/* General Styles */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    background-color: #050816;
+    color: #ffffff;
+    line-height: 1.5;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: #30bfff;
+}
+
+a:hover {
+    color: #ff2b5f;
+}
+
+a:active {
+    color: #ffffff;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.section {
+    padding: 32px 0;
+    border-bottom: 1px solid #111523;
+}
+
+.section h2 {
+    color: #30bfff;
+    margin-bottom: 16px;
+}
+
+
+/* Header and Navigation */
+
+.header {
+    background-color: #080c18;
+    border-bottom: 1px solid #171b2c;
+    padding: 10px 0;
+}
+
+.header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: "Bowlby One", Arial, sans-serif;
+    font-size: 20px;
+    color: #ff2b5f;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.logo:hover {
+    color: #30bfff;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 12px;
+    font-size: 14px;
+}
+
+nav a.current {
+    color: #30bfff;
+}
+
+nav a:hover {
+    color: #30bfff;
+}
+
+nav a:active {
+    color: #ff2b5f;
+}
+
+
+/* Homepage Hero */
+
+.hero {
+    position: relative;
+    min-height: 80vh;
+    background-image: url("images/cherry-grenade-punk-hero.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.35);
+}
+
+.hero-text {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+}
+
+.hero-text h1 {
+    font-family: "Bowlby One", Arial, sans-serif;
+    font-size: 56px;
+    line-height: 1.05;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    max-width: 420px;
+    margin-bottom: 18px;
+}
+
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 14px;
+    padding: 8px 16px;
+    border-radius: 4px;
+    background-color: #ff2b5f;
+    color: #000000;
+    border: 1px solid #ff2b5f;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #ff4e7a;
+    color: #000000;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #30bfff;
+    border: 1px solid #30bfff;
+}
+
+.btn-outline:hover {
+    background-color: #30bfff;
+    color: #000000;
+}
+
+.btn:active {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+
+/* About the Band */
+
+.about-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    align-items: center;
+}
+
+.about-text,
+.about-image {
+    flex: 1;
+    min-width: 260px;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+    border-radius: 8px;
+    border: 2px solid #ff2b5f;
+}
+
+
+/* Featured Tracks */
+
+.featured {
+    text-align: center;
+}
+
+.featured h2 {
+    font-size: 32px;
+}
+
+.tracks {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 10px;
+}
+
+.track {
+    background-color: #0c2a3d;
+    border: 1px solid #30bfff;
+    border-radius: 8px;
+    padding: 16px 20px;
+    width: 220px;
+}
+
+
+/* Homepage Merchandise */
+
+.merch-section {
+    text-align: center;
+}
+
+.merch-section h2 {
+    font-size: 32px;
+}
+
+.merch-preview {
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    gap: 16px;
+    margin-top: 10px;
+    margin-bottom: 16px;
+}
+
+.merch-item {
+    min-width: 0;
+}
+
+.merch-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #1f2338;
+}
+
+.merch-item p {
+    margin-top: 6px;
+    font-size: 13px;
+}
+
+
+/* Newsletter Form */
+
+.signup-section {
+    text-align: center;
+}
+
+.signup-form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.signup-form input {
+    font-family: "Poppins", Arial, sans-serif;
+    padding: 8px 10px;
+    border-radius: 4px;
+    border: 1px solid #222746;
+    background-color: #050816;
+    color: #ffffff;
+}
+
+.signup-form input::placeholder {
+    color: #7b82a4;
+}
+
+
+/* Album Introduction */
+
+.album-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    align-items: center;
+}
+
+.album-cover img {
+    width: 100%;
+    max-width: 280px;
+    border-radius: 8px;
+    border: 2px solid #ff2b5f;
+}
+
+.album-text {
+    flex: 1;
+    min-width: 260px;
+}
+
+.album-text h1 {
+    font-size: 34px;
+    color: #30bfff;
+    margin-bottom: 6px;
+}
+
+.album-text p {
+    max-width: 420px;
+    margin-bottom: 12px;
+}
+
+
+/* Audio Player */
+
+.audio-player {
+    margin-top: 14px;
+}
+
+.audio-player audio {
+    width: 100%;
+    margin-top: 6px;
+}
+
+.audio-player a {
+    display: inline-block;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+
+/* Album Tracklist */
+
+.tracklist {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+    margin-top: 20px;
+}
+
+.tracklist ol {
+    padding-left: 20px;
+    font-size: 18px;
+    line-height: 2.2;
+}
+
+
+/* Album Artwork */
+
+.art-grid {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.art {
+    width: 100%;
+    padding-top: 100%;
+    position: relative;
+    background-color: #111523;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #1f2338;
+}
+
+.art img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.section p + p {
+    margin-top: 12px;
+}
+
+
+/* Merchandise Page */
+
+.merch-intro {
+    text-align: center;
+    padding: 32px 0 0;
+}
+
+.merch-intro h1 {
+    font-size: 40px;
+    color: #30bfff;
+    margin-bottom: 10px;
+}
+
+.merch-grid {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 18px;
+    margin-top: 10px;
+}
+
+.product {
+    background-color: #0a0d1f;
+    border: 1px solid #1e2133;
+    border-radius: 10px;
+    padding: 10px;
+    min-width: 0;
+}
+
+.product img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.product h2 {
+    font-size: 18px;
+    color: #30bfff;
+    margin: 6px 0;
+}
+
+.product p {
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+
+/* Merchandise Order Form */
+
+.order-section {
+    text-align: center;
+}
+
+.order-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
+    max-width: 400px;
+    margin: 15px auto 0;
+    text-align: left;
+}
+
+.order-form label {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    color: #c4c8dd;
+}
+
+.order-form input,
+.order-form select {
+    font-family: "Poppins", Arial, sans-serif;
+    padding: 8px 10px;
+    border-radius: 4px;
+    border: 1px solid #222746;
+    background-color: #050816;
+    color: #ffffff;
+}
+
+
+/* Footer */
+
+.footer {
+    text-align: center;
+    padding: 16px 0;
+    font-size: 12px;
+    color: #a2a7c5;
+    margin-top: 30px;
+}
+
+.accent {
+    color: #ff2b5f;
+}
+
+
+/* Smaller Screens */
+
+@media (max-width: 800px) {
+
+    .merch-preview,
+    .merch-grid {
+        grid-template-columns: auto auto;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .header-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    nav a {
+        margin-left: 0;
+        margin-right: 12px;
+    }
+
+    .merch-preview,
+    .merch-grid {
+        grid-template-columns: auto;
+    }
+
+    .hero-text h1 {
+        font-size: 40px;
+    }
+
+    .tracklist {
+        gap: 0;
+    }
+
+}
